@@ -1,0 +1,380 @@
+{
+  "players": [
+    {
+      "image_name": "grass.png",
+      "folder": "player1",
+      "team": "ally",
+      "moves": [],
+      "flag": false,
+      "keyword": ""
+    },
+    {
+      "image_name": "tenohira.png",
+      "folder": "player1",
+      "team": "ally",
+      "moves": [],
+      "flag": false,
+      "keyword": ""
+    },
+    {
+      "image_name": "no_1.png",
+      "folder": "player1",
+      "team": "ally",
+      "moves": [],
+      "flag": false,
+      "keyword": ""
+    },
+    {
+      "image_name": "no_2.png",
+      "folder": "player1",
+      "team": "ally",
+      "moves": [],
+      "flag": false,
+      "keyword": ""
+    },
+    {
+      "image_name": "no_3.png",
+      "folder": "player1",
+      "team": "ally",
+      "moves": [],
+      "flag": false,
+      "keyword": ""
+    },
+    {
+      "image_name": "no_4.png",
+      "folder": "player1",
+      "team": "ally",
+      "moves": [],
+      "flag": false,
+      "keyword": ""
+    },
+    {
+      "image_name": "no_5.png",
+      "folder": "player1",
+      "team": "ally",
+      "moves": [],
+      "flag": false,
+      "keyword": ""
+    },
+    {
+      "image_name": "no_6.png",
+      "folder": "player1",
+      "team": "ally",
+      "moves": [],
+      "flag": false,
+      "keyword": ""
+    },
+    {
+      "image_name": "no_7.png",
+      "folder": "player1",
+      "team": "ally",
+      "moves": [],
+      "flag": false,
+      "keyword": ""
+    },
+    {
+      "image_name": "no_8.png",
+      "folder": "player1",
+      "team": "ally",
+      "moves": [],
+      "flag": false,
+      "keyword": ""
+    },
+    {
+      "image_name": "no_9.png",
+      "folder": "player1",
+      "team": "ally",
+      "moves": [],
+      "flag": false,
+      "keyword": ""
+    },
+    {
+      "image_name": "no_10.png",
+      "folder": "player1",
+      "team": "ally",
+      "moves": [],
+      "flag": false,
+      "keyword": ""
+    },
+    {
+      "image_name": "no_11.png",
+      "folder": "player1",
+      "team": "ally",
+      "moves": [],
+      "flag": false,
+      "keyword": ""
+    },
+    {
+      "image_name": "no_12.png",
+      "folder": "player1",
+      "team": "ally",
+      "moves": [],
+      "flag": false,
+      "keyword": ""
+    },
+    {
+      "image_name": "no_13.png",
+      "folder": "player1",
+      "team": "ally",
+      "moves": [],
+      "flag": false,
+      "keyword": ""
+    },
+    {
+      "image_name": "no_14.png",
+      "folder": "player1",
+      "team": "ally",
+      "moves": [],
+      "flag": false,
+      "keyword": ""
+    },
+    {
+      "image_name": "no_15.png",
+      "folder": "player1",
+      "team": "ally",
+      "moves": [],
+      "flag": false,
+      "keyword": ""
+    },
+    {
+      "image_name": "no_16.png",
+      "folder": "player1",
+      "team": "ally",
+      "moves": [],
+      "flag": false,
+      "keyword": ""
+    },
+    {
+      "image_name": "no_17.png",
+      "folder": "player1",
+      "team": "ally",
+      "moves": [],
+      "flag": false,
+      "keyword": ""
+    },
+    {
+      "image_name": "no_18.png",
+      "folder": "player1",
+      "team": "ally",
+      "moves": [],
+      "flag": false,
+      "keyword": ""
+    },
+    {
+      "image_name": "no_19.png",
+      "folder": "player1",
+      "team": "ally",
+      "moves": [],
+      "flag": false,
+      "keyword": ""
+    },
+    {
+      "image_name": "no_20.png",
+      "folder": "player1",
+      "team": "ally",
+      "moves": [],
+      "flag": false,
+      "keyword": ""
+    },
+    {
+      "image_name": "no_21.png",
+      "folder": "player1",
+      "team": "ally",
+      "moves": [],
+      "flag": false,
+      "keyword": ""
+    },
+    {
+      "image_name": "no_22.png",
+      "folder": "player1",
+      "team": "ally",
+      "moves": [],
+      "flag": false,
+      "keyword": ""
+    },
+    {
+      "image_name": "no_23.png",
+      "folder": "player1",
+      "team": "ally",
+      "moves": [],
+      "flag": false,
+      "keyword": ""
+    },
+    {
+      "image_name": "no_24.png",
+      "folder": "player1",
+      "team": "ally",
+      "moves": [],
+      "flag": false,
+      "keyword": ""
+    },
+    {
+      "image_name": "wall.png",
+      "folder": "player2",
+      "team": "enemy",
+      "moves": [],
+      "flag": false,
+      "keyword": ""
+    },
+    {
+      "image_name": "siro_koma.png",
+      "folder": "player2",
+      "team": "enemy",
+      "moves": [],
+      "flag": false,
+      "keyword": ""
+    },
+    {
+      "image_name": "ほ.png",
+      "folder": "player2",
+      "team": "enemy",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "siro_aka_batu.png",
+      "folder": "player2",
+      "team": "enemy",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "siro_ao_batu.png",
+      "folder": "player2",
+      "team": "enemy",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "siro_hai__batu.png",
+      "folder": "player2",
+      "team": "enemy",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "siro_ki_batu.png",
+      "folder": "player2",
+      "team": "enemy",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "siro_kuro_batu.png",
+      "folder": "player2",
+      "team": "enemy",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "ki_kuro_batu.png",
+      "folder": "player2",
+      "team": "enemy",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "ore_ind__batu.png",
+      "folder": "player2",
+      "team": "enemy",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "siro_abe_ind__batu.png",
+      "folder": "player2",
+      "team": "enemy",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "歩.png",
+      "folder": "player1",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "rabe_kuro_ten.png",
+      "folder": "player1",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "siro_aka_ten.png",
+      "folder": "player1",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "siro_ao_ten.png",
+      "folder": "player1",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "siro_hai_ten.png",
+      "folder": "player1",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "siro_kuro_ten.png",
+      "folder": "player1",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "kii_kuro_ten.png",
+      "folder": "player1",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "ore_ind_ten.png",
+      "folder": "player1",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "banana.png",
+      "folder": "player1",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "itigo.png",
+      "folder": "player2",
+      "team": "enemy",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    }
+  ]
+}
