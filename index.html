@@ -278,6 +278,27 @@
             margin: 0 4px;
         }
 
+        /* 移動方式の表示 */
+        #move_mode_info {
+            color: #ffff00;
+            margin: 0 4px;
+        }
+
+        /* クリアポップの条件表示 */
+        #win_popup .level_info {
+            font-size: 15px;
+            white-space: normal;
+            margin: 5px 0;
+        }
+
+        #win_diagonal,
+        #win_jump,
+        #win_move_mode {
+            display: inline-block;
+            margin: 3px;
+            white-space: nowrap;
+        }
+
     </style>
 
 </head>
@@ -290,6 +311,7 @@
         <span class="level_info">
             <span id="diagonal_info">斜め：○</span>
             <span id="jump_info">飛び：○</span>
+            <span id="move_mode_info">移動：１コマ</span>
         </span>
     </h1>
 
@@ -339,7 +361,7 @@
                 </button>
 
                 <button id="move_straight_button">
-                    ちょくせん
+                    直線
                 </button>
 
                 <!-- ゲームモード選択 -->
@@ -360,7 +382,7 @@
                     ガイド
                 </button>
 
-                <a href="https://www.hyakusyouen.com/"
+                <a href="https://www.hyakusyouen.com/%EF%BC%92d%E3%82%B2%E3%83%BC%E3%83%A0%E7%B4%B9%E4%BB%8B/"
                 class="home_button">
                     ホームページへ戻る
                 </a>
@@ -384,22 +406,35 @@
 
     </div>
 
-<!-- クリアポップアップ -->
+<!-- クリア・勝利ポップアップ -->
 <dialog id="win_popup">
 
     <h2 id="win_title">クリア！</h2>
 
     <h3>おめでとうございます！</h3>
 
-    <p id="win_moves">今回の手数：0手</p>
+        <!-- クリア時の移動条件 -->
+        <div class="level_info">
 
-    <p id="win_best">自己ベスト：0手</p>
+            <span id="win_diagonal"></span>
 
-    <button id="win_close_button">
-        OK
-    </button>
+            <span id="win_jump"></span>
 
-</dialog>
+            <span id="win_move_mode"></span>
+
+        </div>
+
+        <!-- 今回の移動手数 -->
+        <p id="win_moves"></p>
+
+        <!-- 自己ベスト -->
+        <p id="win_best"></p>
+
+        <button id="win_close_button">
+            OK
+        </button>
+
+    </dialog>
 
 
     <!-- 遊び方ガイド -->
@@ -456,6 +491,7 @@
                 選択した駒が黄色の枠で囲まれます。
             </p>
 
+
             <h3>■ 駒の移動方法</h3>
 
             <p>
@@ -477,10 +513,28 @@
             </p>
 
             <p>
-                ちょくせん：
+                直線：
                 移動経路に障害物がなければ、
                 許可された方向へ何マスでも移動できます。
             </p>
+
+            <h3>■ 自動パス</h3>
+
+            <p>
+                手番のチームに移動できる駒がない場合は、
+                自動的にパスとなり、相手の手番になります。
+                パスは移動手数に含まれません。
+            </p>
+
+            <p>
+                両チームとも移動できない場合は、
+                ゲーム終了となります。
+                リスタートして再挑戦してください。
+            </p>
+
+
+
+
 
             <h3>■ 難易度設定</h3>
 
